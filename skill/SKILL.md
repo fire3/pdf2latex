@@ -9,6 +9,10 @@ Goal: a self-contained LaTeX project whose compiled PDF matches the source in
 layout, pagination, figures, tables, maths, colours and citations. Fonts may
 differ only where unavoidable.
 
+Install this skill with `npx pdf2latex-skill install` (npm/GitHub) or by copying
+this directory to `~/.claude/skills/pdf2latex`. Requirements: a TeX engine and
+Python 3 with PyMuPDF (`pip install pymupdf`).
+
 Work in a scratch layout:
 
 ```
