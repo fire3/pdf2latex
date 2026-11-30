@@ -1,6 +1,6 @@
 # pdf2latex-skill
 
-A **Claude Code skill** (plus a tiny CLI) for reconstructing a PDF — usually an
+A **Claude Code skill** (plus a tiny CLI) — [github.com/fire3/pdf2latex](https://github.com/fire3/pdf2latex) — for reconstructing a PDF — usually an
 academic paper — as a compilable LaTeX project that renders almost identically
 to the original: same page count, same figures and tables on every page, same
 fonts, margins, colours, equations and bibliography.
@@ -30,7 +30,7 @@ npx pdf2latex-skill doctor
 npx pdf2latex-skill install
 
 # from this repository
-npx github:<owner>/pdf2latex-skill install
+npx github:fire3/pdf2latex install
 npx /path/to/pdf2latex-skill install
 
 # project-local instead of ~/.claude/skills

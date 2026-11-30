@@ -28,5 +28,10 @@
   "scripts": {
     "test": "node test/cli.test.js",
     "pack:check": "npm pack --dry-run"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fire3/pdf2latex.git"
+  },
+  "homepage": "https://github.com/fire3/pdf2latex"
 }
