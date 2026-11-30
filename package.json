@@ -1,0 +1,32 @@
+{
+  "name": "pdf2latex-skill",
+  "version": "0.1.0",
+  "description": "Claude Code skill and CLI for reconstructing PDFs as near-identical LaTeX projects (layout, figures, tables, maths, citations).",
+  "license": "MIT",
+  "author": "",
+  "bin": {
+    "pdf2latex-skill": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "skill",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "latex",
+    "pdf",
+    "pdf-to-latex",
+    "reconstruction",
+    "typography"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "test": "node test/cli.test.js",
+    "pack:check": "npm pack --dry-run"
+  }
+}
